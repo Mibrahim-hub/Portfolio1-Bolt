@@ -19,7 +19,7 @@ import { FiServer, FiSettings, FiGitBranch, FiTerminal, FiMonitor, FiActivity } 
 
 export const profile = {
   name: 'Mohamed Ibrahim',
-  roles: ['IT Administrator', 'System Administrator', 'IT Support Specialist'],
+ roles: ['ERP & Accounting Software Support', 'IT Support Specialist', 'IT Administrator', 'System Administrator'],
   subtitle:
     'Helping businesses build secure, reliable and scalable IT infrastructure.',
   summary:
